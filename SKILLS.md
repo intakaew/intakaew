@@ -1,7 +1,7 @@
 <h1 align="center">🧠 Skills &amp; Expertise · ทักษะและความเชี่ยวชาญ</h1>
 
 <p align="center">
-  <sub>Wirunwatcha "JR" Intakaew · IT student · <b>web apps, databases &amp; data analysis</b></sub>
+  <sub>Wirunwatcha "JR" Intakaew · Computer Science student · <b>web apps, databases &amp; data analysis</b></sub>
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@
 | **Google Apps Script** | 🟢🟢🟢⚪⚪ | Web app API, Sheets/Drive, LockService, สิทธิ์และโทเค็น |
 | **Java** | 🟢🟢⚪⚪⚪ | OOP พื้นฐาน (96414) · กำลังเรียน |
 | **HTML5 / CSS3** | 🟢🟢🟢🟢⚪ | Responsive layout, single-file interactive apps |
-| **SQL** | 🟢🟢🟢🟢⚪ | ดูหัวข้อ Databases ด้านบน |
+| **SQL** | 🟢🟢🟢⚪⚪ | ดูหัวข้อ Databases ด้านบน · กำลังพัฒนาต่อ |
 
 ---
 
@@ -80,8 +80,8 @@
 
 ## 🎓 Learning &amp; Communication
 
-- **Academic foundation** — เทคโนโลยีสารสนเทศ มสธ.: database management, IT audit, programming (Java), business intelligence, data analysis, digital organisation
-- **Teaching** — คลิปติวรายหน่วยบน YouTube ครบ 4 วิชา (96414 · 96415 · 99202 · 99322)
+- **Academic foundation** — วิทยาการคอมพิวเตอร์ (วิชาเอก ICT) มสธ.: data communications, IT audit, programming (Java), business intelligence, data analysis, digital organisation
+- **Teaching** — คลิปติวบน YouTube: มสธ. 5 วิชา ครบทุกหน่วย (96412 · 96414 · 96415 · 99202 · 99322) และติวสอบ ก.พ. ภาค ก สัสดี นายสิบตำรวจ อังกฤษจากศูนย์
 - **Knowledge sharing** — Feynman technique, progressive-disclosure presentations
 - **Documentation** — สรุปเนื้อหาเชิงเทคนิคให้เข้าใจง่าย พร้อมเหตุผลประกอบทุกขั้นตอน
 

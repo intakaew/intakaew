@@ -1,8 +1,8 @@
 <h1 align="center">สวัสดีครับ 👋 I'm Wirunwatcha "JR" Intakaew</h1>
 
 <p align="center">
-  <b>นักศึกษา IT มสธ. · สร้างเว็บแอปที่คนใช้งานจริง · ทำสื่อการเรียนและคลิปติว</b><br/>
-  <sub>IT student at STOU · I build small web apps that real people use, and turn hard topics into free tutoring videos 🗺️📚📊</sub>
+  <b>นักศึกษาวิทยาการคอมพิวเตอร์ มสธ. · สร้างเว็บแอปที่คนใช้งานจริง · ทำสื่อการเรียนและคลิปติว</b><br/>
+  <sub>Computer Science student at STOU · I build small web apps that real people use, and turn hard topics into free tutoring videos 🗺️📚📊</sub>
 </p>
 
 <p align="center">
@@ -66,6 +66,8 @@
 เกมฝึกโจทย์สอบ ก.พ. ภาค ก 21 ด่าน กว่า 1,600 ข้อ มีเฉลยทีละขั้น ทบทวนข้อที่ผิด และสอบจำลองจับเวลา เล่นบนมือถือและออฟไลน์ได้
 <br/><sub>A free, offline-ready practice game for Thailand's civil service exam. โจทย์แต่งขึ้นใหม่เพื่อฝึก ไม่ใช่ข้อสอบจริง</sub>
 
+<p align="center"><a href="https://kpquest-7mb.pages.dev"><img src="./kpquest.png" width="80%" alt="ภาพปกเกม ภาค ก Quest: เกมฝึกโจทย์ ก.พ. ภาค ก 21 ด่าน 1,600+ ข้อ เล่นฟรีบนมือถือ"></a></p>
+
 #### 🎬 คลิปติว · Tutoring videos &nbsp;·&nbsp; [ช่อง Intakaew ติวสอบ ↗](https://www.youtube.com/@Intakaew159)
 
 สรุปเนื้อหาพร้อมแบบฝึกและเฉลยพร้อมเหตุผล สำหรับคนทำงานที่มีเวลาอ่านน้อย เสียงพากย์และสไลด์สร้างด้วยสคริปต์ Python ที่เขียนเอง
@@ -100,10 +102,11 @@
 
 ### 🎓 การเรียน · Education
 
-**เทคโนโลยีสารสนเทศ · มหาวิทยาลัยสุโขทัยธรรมาธิราช (มสธ.)**
+**วท.บ. วิทยาการคอมพิวเตอร์ (วิชาเอก ICT) · มหาวิทยาลัยสุโขทัยธรรมาธิราช (มสธ.)**
+<br/><sub>B.Sc. Computer Science (ICT major), Sukhothai Thammathirat Open University</sub>
 
-- **ภาค 1/2569:** 96414 การโปรแกรมคอมพิวเตอร์ (Java) · 96415 ระบบธุรกิจอัจฉริยะ · 99202 การวิเคราะห์ข้อมูล
-- **เรียนมาแล้ว:** 96408 ฐานข้อมูล / SQL · 96304 การสื่อสารข้อมูลและเครือข่าย · 96404 IT Audit และการควบคุมภายใน · 99322 องค์กรดิจิทัลและการบริหารจัดการ
+- **กำลังเรียน (ภาค 1/2569):** 96414 การโปรแกรมคอมพิวเตอร์ (Java) · 96415 ระบบธุรกิจอัจฉริยะ · 99202 การวิเคราะห์ข้อมูล
+- **ตัวอย่างวิชาที่ผ่านแล้ว:** 96304 การสื่อสารข้อมูลและเครือข่าย · 96404 IT Audit และการควบคุมภายใน · 99322 องค์กรดิจิทัลและการบริหารจัดการ
 
 ---
 
