@@ -17,10 +17,8 @@
 
 | Area | รายละเอียด · Details |
 |---|---|
-| **SQL** | T-SQL (SQL Server), MySQL, PostgreSQL — `SELECT` ซับซ้อน, `JOIN`, subquery, window functions |
+| **SQL** | MySQL, PostgreSQL — `SELECT` ซับซ้อน, `JOIN`, subquery, window functions |
 | **Database design** | Normalization (1NF → 2NF → 3NF → BCNF), ER modeling, การออกแบบ schema จาก requirement |
-| **Programmability** | Stored procedures, views, triggers, transactions & concurrency |
-| **Performance** | Indexing strategy, การอ่าน execution plan, query optimization |
 | **Data wrangling** | ทำความสะอาด/แปลงข้อมูล (Excel, `openpyxl`), ตรวจสอบคุณภาพข้อมูล |
 
 ---

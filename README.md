@@ -6,26 +6,27 @@
 </p>
 
 <p align="center">
-  <a href="https://intakaew.github.io/meter-map/?demo"><img src="https://img.shields.io/badge/Demo-Meter_Map-2ea44f?style=flat-square" alt="Meter Map"></a>
+  <a href="https://intakaew.github.io/meter-map/"><img src="https://img.shields.io/badge/Demo-Meter_Map-2ea44f?style=flat-square" alt="Meter Map"></a>
   <a href="https://intakaew.github.io/flat-bill-demo/"><img src="https://img.shields.io/badge/Demo-Flat_Bills-1f6feb?style=flat-square" alt="Flat Bills demo"></a>
   <a href="https://sarabun-m1pan3.netlify.app/"><img src="https://img.shields.io/badge/Try-Letter_Drafter-8957e5?style=flat-square" alt="Letter Drafter"></a>
-  <a href="https://www.youtube.com/playlist?list=PLZRH1BAzc41c"><img src="https://img.shields.io/badge/YouTube-Tutoring_videos-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://kpquest-7mb.pages.dev"><img src="https://img.shields.io/badge/Play-Exam_Quest-f59e0b?style=flat-square" alt="Exam Quest"></a>
+  <a href="https://www.youtube.com/@Intakaew159"><img src="https://img.shields.io/badge/YouTube-Tutoring_videos-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 ---
 
 ### ⭐ ผลงานเด่น · Featured work
 
-#### 🗺️ [แผนที่มิเตอร์ไฟฟ้า–น้ำประปา · Utility Meter Map](https://github.com/intakaew/meter-map) &nbsp;·&nbsp; [ลองใช้ (ข้อมูลสมมติ) ↗](https://intakaew.github.io/meter-map/?demo)
+#### 🗺️ [แผนที่มิเตอร์ไฟฟ้า–น้ำประปา · Utility Meter Map](https://github.com/intakaew/meter-map) &nbsp;·&nbsp; [ลองใช้ (ข้อมูลสมมติ) ↗](https://intakaew.github.io/meter-map/)
 
-หน่วยงานใช้งานจริง ติดตามการใช้ไฟฟ้าและน้ำประปารายเดือนตามมาตรการประหยัดพลังงาน
-<br/><sub>A live web app a real organisation uses to track monthly electricity and water use. ข้อมูลจริงเปิดดูได้เฉพาะผู้มีรหัส · ภาพด้านล่างเป็นข้อมูลตัวอย่าง (ค่ายสมมติ)</sub>
+เว็บติดตามการใช้ไฟฟ้าและน้ำประปาของหน่วยงานบนแผนที่ 3 มิติ มีหน่วยงานใช้งานจริง และเปิดโค้ดให้นำไปติดตั้งเองได้ฟรี
+<br/><sub>Tracks an organisation's monthly electricity and water use on a 3D map. In real use, with the source open to everyone. ภาพและตัวอย่างเป็นวิทยาเขตสมมติ ไม่ใช่สถานที่จริง</sub>
 
-<p align="center"><a href="https://intakaew.github.io/meter-map/?demo"><img src="./meter-map-preview.jpg" width="100%" alt="ภาพหน้าจอเว็บแผนที่มิเตอร์: แผนที่ดาวเทียม 3 มิติ อาคารแยกสีตามหน่วย หมุดมิเตอร์ และแนวท่อประปา"></a></p>
+<p align="center"><a href="https://intakaew.github.io/meter-map/"><img src="./meter-map-3d.jpg" width="100%" alt="วิทยาเขตสมมติ 3 มิติในเว็บแผนที่มิเตอร์: อาคาร ถนน ต้นไม้ และแนวท่อประปาสีน้ำเงิน"></a></p>
 
-- แผนที่ดาวเทียม 3 มิติด้วย **MapLibre GL** แสดงอาคารแยกสีตามหน่วย แนวท่อ และหมุดมิเตอร์ ติด QR ที่มิเตอร์และใช้บนมือถือได้
-- แบ่งสิทธิ์ 3 ระดับ: ผู้ชม ผู้กรอก และผู้ดูแล ผู้ใช้สมัครเองแล้วรอผู้ดูแลอนุมัติ ระบบตรวจสิทธิ์ฝั่งเซิร์ฟเวอร์ทุกคำขอ
-- ฝั่งเซิร์ฟเวอร์ใช้ **Google Apps Script** และเก็บข้อมูลใน Sheet/Drive แบบไม่มีค่าใช้จ่าย รหัสผ่านเก็บเป็นแฮชใส่เกลือ มีทดสอบอัตโนมัติ 34 ข้อบน Google จำลอง
+- แผนที่ 3 มิติวาดด้วย **WebGL2** บน **MapLibre GL** แตะหมุดมิเตอร์เพื่อดูกราฟรายเดือนและเทียบรายปี ใช้บนมือถือได้
+- เตือนเมื่อใช้มากผิดปกติ บันทึกจุดน้ำรั่ว รวมรายงานประจำเดือนของแต่ละฝ่าย และสร้าง QR ไปติดที่มิเตอร์
+- แบ่งสิทธิ์ผู้ชม ผู้กรอก และผู้ดูแล ตรวจสิทธิ์ฝั่งเซิร์ฟเวอร์ด้วย **Google Apps Script** เก็บข้อมูลใน Google Sheet มีทดสอบอัตโนมัติ 57 ข้อบน Google จำลอง
 
 #### 📝 ร่างหนังสือราชการ · Thai Official Letter Drafter &nbsp;·&nbsp; [ลองใช้ ↗](https://sarabun-m1pan3.netlify.app/)
 
@@ -60,22 +61,40 @@
 - กรอกเลขมิเตอร์แล้วระบบคิดค่าไฟตามอัตราขั้นบันไดให้ แนบสลิปได้ แบ่งจ่ายครึ่งได้ และบันทึกใบแจ้งยอดเป็นรูปเพื่อส่งทางไลน์
 - ฉบับจริงใช้ **Supabase** (PostgreSQL, Auth, Storage) กับ Netlify ส่วนฉบับตัวอย่างใช้ฐานข้อมูลจำลองในเบราว์เซอร์
 
-#### 🎬 คลิปติว · Tutoring videos (YouTube)
+#### 🎮 ภาค ก Quest · Exam Quest &nbsp;·&nbsp; [เล่นฟรี ↗](https://kpquest-7mb.pages.dev)
 
-ผมทำเอกสารสรุปและคลิปติวครบทุกหน่วย หน่วยละ 1 ตอน เสียงพากย์และสไลด์สร้างด้วยสคริปต์ Python ที่เขียนเอง เปิดให้ดูฟรี
-<br/><sub>Unit-by-unit tutoring playlists, produced with my own Python slide + narration pipeline.</sub>
+เกมฝึกโจทย์สอบ ก.พ. ภาค ก 21 ด่าน กว่า 1,600 ข้อ มีเฉลยทีละขั้น ทบทวนข้อที่ผิด และสอบจำลองจับเวลา เล่นบนมือถือและออฟไลน์ได้
+<br/><sub>A free, offline-ready practice game for Thailand's civil service exam. โจทย์แต่งขึ้นใหม่เพื่อฝึก ไม่ใช่ข้อสอบจริง</sub>
+
+#### 🎬 คลิปติว · Tutoring videos &nbsp;·&nbsp; [ช่อง Intakaew ติวสอบ ↗](https://www.youtube.com/@Intakaew159)
+
+สรุปเนื้อหาพร้อมแบบฝึกและเฉลยพร้อมเหตุผล สำหรับคนทำงานที่มีเวลาอ่านน้อย เสียงพากย์และสไลด์สร้างด้วยสคริปต์ Python ที่เขียนเอง
+<br/><sub>Free exam-prep videos, produced with my own Python slide and narration pipeline.</sub>
+
+**ติวสอบ**
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="https://www.youtube.com/playlist?list=PLQShSNrE0Qc0"><img src="https://i.ytimg.com/vi/Ynpm_be6FXQ/hqdefault.jpg" width="100%" alt="ก.พ. ภาค ก เริ่มที่นี่ แล้วต่อรายวิชา"></a><br/><b>ก.พ. ภาค ก</b><br/><sub>เริ่มที่นี่ แล้วต่อรายวิชา</sub></td>
+<td align="center" width="25%"><a href="https://www.youtube.com/playlist?list=PLCxSQ0DVLKtk"><img src="https://i.ytimg.com/vi/zPNfg2e-UZ8/hqdefault.jpg" width="100%" alt="สัสดี ติวสอบตามตัวบทกฎหมาย"></a><br/><b>สัสดี</b><br/><sub>ติวสอบตามตัวบทกฎหมาย</sub></td>
+<td align="center" width="25%"><a href="https://www.youtube.com/playlist?list=PLT51aIf-YL-s"><img src="https://i.ytimg.com/vi/C9yosK4dn4o/hqdefault.jpg" width="100%" alt="นายสิบตำรวจ คลิปเต็มรายพาร์ต"></a><br/><b>นายสิบตำรวจ</b><br/><sub>คลิปเต็มรายพาร์ต</sub></td>
+<td align="center" width="25%"><a href="https://www.youtube.com/playlist?list=PLV-0hTKwQTT4"><img src="https://i.ytimg.com/vi/8vFCTNgq1os/hqdefault.jpg" width="100%" alt="อังกฤษจากศูนย์ 4 ตอน เรียนตามลำดับ"></a><br/><b>อังกฤษจากศูนย์</b><br/><sub>4 ตอน เรียนตามลำดับ</sub></td>
+</tr>
+</table>
+
+**วิชา มสธ.** (วิชาละ 15 ตอน ครบทุกหน่วย)
 
 <table>
 <tr>
 <td align="center" width="20%"><a href="https://www.youtube.com/playlist?list=PLZRH1BAzc41c"><img src="https://i.ytimg.com/vi/jo5_oE_KeBg/hqdefault.jpg" width="100%" alt="96414 การโปรแกรมคอมพิวเตอร์"></a><br/><b>96414</b><br/><sub>การโปรแกรมคอมพิวเตอร์</sub></td>
 <td align="center" width="20%"><a href="https://www.youtube.com/playlist?list=PLYOUs3n7NpDg"><img src="https://i.ytimg.com/vi/-PB-5t1yBcI/hqdefault.jpg" width="100%" alt="96415 ระบบธุรกิจอัจฉริยะ"></a><br/><b>96415</b><br/><sub>ระบบธุรกิจอัจฉริยะ</sub></td>
+<td align="center" width="20%"><a href="https://www.youtube.com/playlist?list=PLLaFe0H3jEsA"><img src="https://i.ytimg.com/vi/d7hfY4d1DeE/hqdefault.jpg" width="100%" alt="96412 การบริหารโครงการด้าน IT"></a><br/><b>96412</b><br/><sub>การบริหารโครงการด้าน IT</sub></td>
 <td align="center" width="20%"><a href="https://www.youtube.com/playlist?list=PLBC8iGysAT8E"><img src="https://i.ytimg.com/vi/sF2zBynNk1I/hqdefault.jpg" width="100%" alt="99202 การวิเคราะห์ข้อมูล"></a><br/><b>99202</b><br/><sub>การวิเคราะห์ข้อมูล</sub></td>
-<td align="center" width="20%"><a href="https://www.youtube.com/playlist?list=PLOpWmKg_VcPE"><img src="https://i.ytimg.com/vi/2aJKZTK2EvA/hqdefault.jpg" width="100%" alt="99322 องค์กรดิจิทัลและการบริหารจัดการ"></a><br/><b>99322</b><br/><sub>องค์กรดิจิทัลฯ</sub></td>
-<td align="center" width="20%"><a href="https://www.youtube.com/playlist?list=PLCxSQ0DVLKtk"><img src="https://i.ytimg.com/vi/zPNfg2e-UZ8/hqdefault.jpg" width="100%" alt="ติวสอบสายงานสัสดี"></a><br/><b>สัสดี</b><br/><sub>ติวสอบตามตัวบทกฎหมาย</sub></td>
+<td align="center" width="20%"><a href="https://www.youtube.com/playlist?list=PLOpWmKg_VcPE"><img src="https://i.ytimg.com/vi/2aJKZTK2EvA/hqdefault.jpg" width="100%" alt="99322 องค์กรดิจิทัลฯ"></a><br/><b>99322</b><br/><sub>องค์กรดิจิทัลฯ</sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>มี 4 วิชาของ มสธ. วิชาละ 15 ตอน และติวสอบสายงานสัสดี 11 ตอน พร้อม Shorts · กดภาพเพื่อเปิดเพลย์ลิสต์</sub></p>
+<p align="center"><sub>กดภาพเพื่อเปิดเพลย์ลิสต์</sub></p>
 
 ---
 
@@ -83,8 +102,8 @@
 
 **เทคโนโลยีสารสนเทศ · มหาวิทยาลัยสุโขทัยธรรมาธิราช (มสธ.)**
 
-- **ภาค 1/2569:** 96414 การโปรแกรมคอมพิวเตอร์ (Java) · 96415 ระบบธุรกิจอัจฉริยะ · 99202 การวิเคราะห์ข้อมูล · 99322 องค์กรดิจิทัลและการบริหารจัดการ
-- **เรียนมาแล้ว:** 96408 ฐานข้อมูล / SQL · 96304 การสื่อสารข้อมูลและเครือข่าย · 96404 IT Audit และการควบคุมภายใน
+- **ภาค 1/2569:** 96414 การโปรแกรมคอมพิวเตอร์ (Java) · 96415 ระบบธุรกิจอัจฉริยะ · 99202 การวิเคราะห์ข้อมูล
+- **เรียนมาแล้ว:** 96408 ฐานข้อมูล / SQL · 96304 การสื่อสารข้อมูลและเครือข่าย · 96404 IT Audit และการควบคุมภายใน · 99322 องค์กรดิจิทัลและการบริหารจัดการ
 
 ---
 
@@ -96,7 +115,7 @@
 
 | ด้าน | ใช้ในงานจริง | จากการเรียน |
 |---|---|---|
-| 💻 Web | JavaScript · HTML/CSS · MapLibre GL · Google Apps Script · Supabase · Netlify / GitHub Pages | Java (OOP) |
+| 💻 Web | JavaScript · HTML/CSS · MapLibre GL · WebGL2 · Google Apps Script · Supabase · Cloudflare / Netlify / GitHub Pages | Java (OOP) |
 | 🗄️ Data | PostgreSQL (Supabase) · Google Sheets as a backend · Python scripting | SQL · ER modeling · Normalization · สถิติวิเคราะห์ข้อมูล |
 | 🛡️ Security | สิทธิ์ตามบทบาท · ตรวจสิทธิ์ฝั่งเซิร์ฟเวอร์ · แฮชรหัสผ่านใส่เกลือ · จำกัดจำนวนคำขอ | CIA triad · cryptography · network fundamentals |
 | 🧰 Tools | ทดสอบอัตโนมัติด้วยบริการจำลอง · Git · Python + ffmpeg ทำวิดีโอ | IT Audit |
