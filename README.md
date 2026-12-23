@@ -127,6 +127,15 @@
 
 ---
 
+### 📬 ติดต่อ · Contact
+
+- **จ้างงาน:** [Fastwork ↗](https://fastwork.co/user/intakaew99) รับทำเว็บแอปบันทึกข้อมูล เชื่อม Google Sheets กับ LINE แปลง PDF เป็น Word และสอนใช้ Claude
+- **ติวสอบ:** [เพจ Intakaew ติวสอบ ↗](https://www.facebook.com/profile.php?id=61597120201889) บน Facebook และ[ช่อง YouTube ↗](https://www.youtube.com/@Intakaew159)
+
+<sub>Hire me on Fastwork for small web apps, Google Sheets + LINE integrations, document conversion, or Claude coaching. Exam-prep updates are on Facebook and YouTube.</sub>
+
+---
+
 <p align="center">
   <sub>⚡ "Build what people actually use — then test it properly." · สร้างของที่คนใช้จริง แล้วทดสอบให้ถูกวิธี</sub>
 </p>
